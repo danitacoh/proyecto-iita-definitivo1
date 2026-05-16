@@ -105,9 +105,14 @@ def abrir_juego(nombre_tematica):
     ventana.configure(bg=color_fondo)
     ventana.geometry("1000x1000")
 
+
+
+
     #titulo 
     titulo = tk.Label(ventana, text="WORDLE", font=("Arial",48, "bold"), bg=color_fondo, fg=color_texto)
     titulo.pack(pady=10)
+
+
 
     #grilla
     marco = tk.Frame(ventana, bg=color_fondo)
@@ -124,9 +129,12 @@ def abrir_juego(nombre_tematica):
         celdas.append(fila_celdas)
         letras.append(fila_letras)
 
+
+
     #racha
     racha_label = tk.Label(ventana, text=f"🔥 Racha: {datos["racha"]}", font=("Arial, 14"), bg=color_fondo, fg=color_texto)
     racha_label.pack(pady=5)
+
 
     #mensaje
     mensaje_label = tk.Label(ventana, text="", font=("Arial", 14), bg=color_fondo, fg=color_texto)
@@ -149,7 +157,7 @@ def iniciar_tematica(nombre, seleccion):
 def mostrar_seleccion(): 
     seleccion = tk.Tk()
     seleccion.title("WORDLE")
-    seleccion.geometry("400x500")
+    seleccion.geometry("1000x1000")
     seleccion.configure(bg=color_fondo)
 
     tk.Label(seleccion, text="WORDLE", font=("Arial", 48, "bold"), bg=color_fondo, fg=color_texto).pack(pady=30)

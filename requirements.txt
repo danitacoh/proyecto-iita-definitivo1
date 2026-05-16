@@ -1,0 +1,6 @@
+#para mi proyecto no hice instalaciones externas
+#use estas librerias:
+#- tkinter
+#- json
+#- os 
+#- random
